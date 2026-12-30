@@ -51,17 +51,40 @@
 
 ---
 
+<a name="sf-download"></a>
+
 ## Скачать
 
-| Платформа | Версия | Формат | Размер |
-|:----------|:------:|:------:|:------:|
-| 🖥️ ПК (Steam) | 1.0 | ZIP | 2,8 МБ |
-| 📱 Android | 1.0 | APK | 265 МБ |
+<div align="center">
 
-> Релиз находится на этапе подготовки к публикации.
+### Русификатор Sunderfolk — Версия 1.0
 
-Если вы играете с помощью клавиатуры и мыши,
-достаточно скачать русификатор для ПК.
+<img src="https://img.shields.io/badge/Steam-Скачать_для_ПК-1A9FFF?style=for-the-badge&logo=steam&logoColor=white&labelColor=1B2838" width="300" height="40" alt="Скачать для ПК">
+
+**2,8 МБ · ZIP**
+
+Основной источник — GitHub · Резервный — Яндекс Диск
+
+<br>
+
+<img src="https://img.shields.io/badge/Android-Скачать_APK-238636?style=for-the-badge&logo=android&logoColor=white&labelColor=263238" width="300" height="40" alt="Скачать для Android">
+
+**265 МБ · APK**
+
+Основной источник — GitHub · Резервный — Яндекс Диск
+
+<br>
+
+<img src="./Sunderfolk_RU_QR.png" width="164" alt="QR-код для скачивания">
+
+*Отсканируйте QR-код камерой смартфона,
+чтобы открыть раздел скачивания на телефоне.*
+
+</div>
+
+> [!NOTE]
+> Если вы играете с помощью клавиатуры и мыши,
+> достаточно скачать русификатор для ПК.
 
 ---
 
