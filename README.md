@@ -55,21 +55,36 @@
 
 ## Скачать
 
+
 <div align="center">
 
 ### Русификатор Sunderfolk — Версия 1.0
 
+*Скачивание станет доступно после публикации релиза.*
+
+<a href="https://github.com/SilverPoi/Sunderfolk-RU/releases/latest/download/Sunderfolk-RU-PC.zip">
 <img src="https://img.shields.io/badge/Steam-Скачать_для_ПК-1A9FFF?style=for-the-badge&logo=steam&logoColor=white&labelColor=1B2838" width="300" height="40" alt="Скачать для ПК">
+</a>
 
 **2,8 МБ · ZIP**
+
+<!--
+<img src="https://img.shields.io/github/downloads/SilverPoi/Sunderfolk-RU/Sunderfolk-RU-PC.zip?style=flat-square&label=Скачиваний&color=1A9FFF&logo=github&displayAssetName=false" alt="Количество скачиваний для ПК">
+-->
 
 Основной источник — GitHub · Резервный — Яндекс Диск
 
 <br>
 
+<a href="https://github.com/SilverPoi/Sunderfolk-RU/releases/latest/download/Sunderfolk-RU-Android.apk">
 <img src="https://img.shields.io/badge/Android-Скачать_APK-238636?style=for-the-badge&logo=android&logoColor=white&labelColor=263238" width="300" height="40" alt="Скачать для Android">
+</a>
 
 **265 МБ · APK**
+
+<!--
+<img src="https://img.shields.io/github/downloads/SilverPoi/Sunderfolk-RU/Sunderfolk-RU-Android.apk?style=flat-square&label=Скачиваний&color=238636&logo=github&displayAssetName=false" alt="Количество скачиваний для Android">
+-->
 
 Основной источник — GitHub · Резервный — Яндекс Диск
 
@@ -87,6 +102,7 @@
 > достаточно скачать русификатор для ПК.
 
 ---
+
 
 ## Совместимость
 
