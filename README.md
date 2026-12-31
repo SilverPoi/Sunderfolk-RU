@@ -121,7 +121,7 @@
 
 <img src="https://img.shields.io/github/downloads/SilverPoi/Sunderfolk-RU/Sunderfolk-RU-PC.zip?style=flat-square&label=Скачиваний&color=1A9FFF&logo=github&displayAssetName=false" alt="Количество скачиваний для ПК">
 
-Основной источник — GitHub · Резервный — Яндекс Диск
+Основной источник — GitHub · Резервный — [Яндекс Диск](https://disk.yandex.ru/d/3IU4Z_CCeYuNNg)
 
 <br>
 
@@ -135,7 +135,7 @@
 <img src="https://img.shields.io/github/downloads/SilverPoi/Sunderfolk-RU/Sunderfolk-RU-Android.apk?style=flat-square&label=Скачиваний&color=238636&logo=github&displayAssetName=false" alt="Количество скачиваний для Android">
 
 
-Основной источник — GitHub · Резервный — Яндекс Диск
+Основной источник — GitHub · Резервный — [Яндекс Диск](https://disk.yandex.ru/d/ne4meXJIwOod5w)
 
 <br>
 
